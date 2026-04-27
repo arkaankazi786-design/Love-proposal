@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        text-align: center;
+        color: #fff;
+    }
+
+    .container {
+        margin-top: 100px;
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    p {
+        font-size: 1.5em;
+    }
+
+    button {
+        padding: 15px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 10px;
+    }
+
+    #yesBtn {
+        background-color: #28a745;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: #dc3545;
+        color: white;
+        position: absolute;
+    }
+
+    #response {
+        margin-top: 30px;
+        font-size: 2em;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Hey ❤️</h1>
+    <p>I have something special to ask you...</p>
+    <p>Will you be mine? 💖</p>
+
+    <button id="yesBtn" onclick="sayYes()">Yes 💕</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😢</button>
+
+    <div id="response">Yay! You made me the happiest person! 💖🥰</div>
+</div>
+
+<script>
+function sayYes() {
+    document.getElementById("response").style.display = "block";
+}
+
+function moveNo() {
+    const button = document.getElementById("noBtn");
+    const x = Math.random() * window.innerWidth * 0.8;
+    const y = Math.random() * window.innerHeight * 0.8;
+
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
